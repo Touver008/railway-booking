@@ -1,9 +1,9 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const TrainCard = ({ train }) => {
   return (
     <div className="train-container">
-      
       <div className="train-info">
         <h3 className="train-number">Потяг {train.number}</h3>
         <p className="train-route">
@@ -18,9 +18,9 @@ const TrainCard = ({ train }) => {
       </div>
 
       <div>
-        <button className="counter">
-          Вибрати місця
-        </button>
+        <Link to={`/booking/${train.id}`}>
+        <button className="counter">Вибрати місця</button>
+        </Link>
       </div>
 
     </div>
