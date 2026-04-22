@@ -1,42 +1,42 @@
 export const trains = [
   {
     id: "1",
-    number: "045Д",
-    departureCity: "Харків-Пасажирський",
-    arrivalCity: "Ужгород",
-    departureTime: "2026-04-17T17:04",
-    duration: "22 год 18 хв"
+    number: "Східний Експрес №01", // Замість "045Д"
+    departureCity: "Париж",
+    arrivalCity: "Стамбул",
+    departureTime: "2026-04-17T17:00",
+    arrivalTime: "2026-04-18T16:00"
   },
   {
     id: "2",
-    number: "850Л",
+    number: "Золотий Орел №07",
     departureCity: "Львів",
-    arrivalCity: "Рокитне-Волинське",
+    arrivalCity: "Відень",
     departureTime: "2026-04-17T07:23",
-    duration: "6 год 54 хв"
+    arrivalTime: "2026-04-17T14:17",
   },
   {
     id: "3",
-    number: "012Л",
-    departureCity: "Львів",
-    arrivalCity: "Одеса-Головна",
+    number: "Блакитний Експрес",
+    departureCity: "Ніцца",
+    arrivalCity: "Монте-Карло",
     departureTime: "2026-04-17T21:10",
-    duration: "10 год 56 хв"
+    arrivalTime: "2026-04-18T08:06",
   },
   {
     id: "4",
-    number: "083Л",
-    departureCity: "Ужгород",
-    arrivalCity: "Дніпро-Головний",
-    departureTime: "2026-04-17T16:40",
-    duration: "20 год 5 хв"
+    number: "Віденський Вальс",
+    departureCity: "Відень",
+    arrivalCity: "Венеція",
+    departureTime: "2026-04-19T20:15",
+    arrivalTime: "2026-04-20T08:30"
   },
   {
     id: "5",
-    number: "060Л",
-    departureCity: "Чоп",
-    arrivalCity: "Київ-Пасажирський",
-    departureTime: "2026-04-17T14:58",
-    duration: "18 год 44 хв"
+    number: "Галицька Легенда",
+    departureCity: "Львів",
+    arrivalCity: "Краків",
+    departureTime: "2026-04-19T09:00",
+    arrivalTime: "2026-04-19T14:45"
   }
 ];

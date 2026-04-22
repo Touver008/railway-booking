@@ -1,42 +1,72 @@
 :root {
-  --text: #660005; 
-  --text-h: #660005; 
-  --bg: #FAF4D4;
-  --border: #660005; 
-  --code-bg: rgba(223, 143, 156, 0.2);
-  --accent: #DF8F9C; 
-  --train-list-container: #DF8F9C;
-  --accent-bg: rgba(223, 143, 156, 0.15);
-  --shadow: rgba(102, 0, 5, 0.1) 0 10px 15px -3px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --text: #F5E6CA; /* Колір старого паперу */
+  --accent: #D4AF37; /* Латунь/Золото */
+  --bg-deep: #2D1C12; /* Глибоке темне дерево */
+  --bg-card: #422B1E; /* Світліше дерево для карток */
+  --border: #D4AF37; 
+  --shadow: rgba(0, 0, 0, 0.6) 0px 10px 20px;
 }
 
 body {
   margin: 0;
+  background-color: #1a100a;
+  font-family: 'EB Garamond', serif; /* Вінтажний шрифт */
+  color: var(--text);
 }
 
 #root {
-  width: 1126px;
-  max-width: 100%;
+  max-width: 1126px; /* Виправляємо фіксовану ширину */
+  width: 100%;
   margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+  min-height: 100vh;
+  /* Градієнт, що імітує вертикальні волокна дерева */
+  background: linear-gradient(to right, #2D1C12, #3E2719, #2D1C12);
+  border-left: 4px solid #1a0f0a;
+  border-right: 4px solid #1a0f0a;
+  box-shadow: 0 0 50px rgba(0,0,0,0.5);
+  padding-bottom: 50px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  color: var(--accent);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  margin-top: 40px;
+  letter-spacing: 2px;
+}
+.title-wrapper {
+  text-align: center; /* Центруємо вміст */
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+h1 {
+  display: inline-block; /* Щоб рамка була тільки навколо тексту */
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  color: var(--accent); /* Наш латунний колір #D4AF37 */
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  margin: 40px auto;
+  
+  /* Ефект гравіювання: темна тінь для глибини та легке сяйво латуні */
+  text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.8), 
+               0 0 15px rgba(212, 175, 55, 0.2);
+  
+  /* Додамо елегантні лінії з боків або знизу */
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 10px;
+  position: relative;
+}
+
+/* Додамо декоративні елементи з боків (як на старих вивісках) */
+h1::before, h1::after {
+  content: "✦";
+  font-size: 24px;
+  margin: 0 20px;
+  vertical-align: middle;
+  opacity: 0.8;
 }
 
 h1, h2 {
